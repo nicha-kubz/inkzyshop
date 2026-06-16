@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>inkzyshop.xyz 💗</title>
+
+<style>
+body{
+margin:0;
+font-family:sans-serif;
+background:linear-gradient(135deg,#ffe6f0,#e6f0ff);
+}
+
+header{
+text-align:center;
+padding:40px;
+background:linear-gradient(90deg,#ff69b4,#a78bfa);
+color:white;
+}
+
+h1{margin:0;font-size:40px;}
+
+.shop{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:30px;
+}
+
+.card{
+width:240px;
+background:white;
+border-radius:16px;
+padding:15px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.title{
+color:#ff4fa3;
+font-weight:bold;
+}
+
+button{
+margin-top:10px;
+padding:10px;
+border:none;
+border-radius:10px;
+background:#ff4fa3;
+color:white;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>💗 inkzyshop.xyz 💗</h1>
+<p>Roblox Cute Shop</p>
+</header>
+
+<div class="shop">
+
+<div class="card">
+<div class="title">🌸 VIP CODE</div>
+<p>฿49</p>
+<button onclick="alert('VIP CODE: VIP-001')">ซื้อ</button>
+</div>
+
+<div class="card">
+<div class="title">✨ SKIN CODE</div>
+<p>฿99</p>
+<button onclick="alert('SKIN CODE: SKIN-778')">ซื้อ</button>
+</div>
+
+<div class="card">
+<div class="title">💎 RARE CODE</div>
+<p>฿149</p>
+<button onclick="alert('RARE CODE: RARE-552')">ซื้อ</button>
+</div>
+
+</div>
+
+</body>
+</html>
